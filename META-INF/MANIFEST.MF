@@ -1,0 +1,10 @@
+Manifest-Version: 1.0
+Bundle-ManifestVersion: 2
+Bundle-SymbolicName: llm.agent
+Bundle-Name: JDevMate - LLM Agent for Oracle JDeveloper
+Bundle-Version: 0.2.0
+Bundle-ClassPath: .
+Require-Bundle: oracle.ide,oracle.javaxide,oracle.javatools,
+ oracle.javatools-nodeps,oracle.javatools-exports,oracle.ide.library,
+ oracle.jdeveloper.build,oracle.jdeveloper.java.core,oracle.jdeveloper.common
+Export-Package: llmagent

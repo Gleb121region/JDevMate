@@ -1,0 +1,12 @@
+/build/
+/dist/*
+!/dist/JDevMate.jdev.jar
+*.bak*
+.env
+.env.*
+/.idea/
+/.vscode/
+*.class
+*.log
+.DS_Store
+Thumbs.db
